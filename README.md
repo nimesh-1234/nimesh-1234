@@ -62,38 +62,62 @@
 ## ⚙️ GitHub Analytics & Metrics
 
 <p align="center">
-  <img align="right" alt="Coding GIF" width="260" src="https://cdn.dribbble.com/users/1277312/screenshots/14733298/media/39b1045e593737587dd60e42c8422d1f.gif" style="margin-left: 15px;">
+  <img align="right" alt="Coding GIF" width="260"
+    src="https://cdn.dribbble.com/users/1277312/screenshots/14733298/media/39b1045e593737587dd60e42c8422d1f.gif"
+    style="margin-left: 15px;">
 </p>
 
-<!-- Side-by-Side Original Stats Cards (Fixed URL Encoding for Hyphen) -->
+<!-- GitHub Stats & Streak Stats -->
 <p align="left">
   <a href="https://github.com/nimesh-1234">
-    <img src="https://github-readme-stats-git-master-anuraghazras-projects.vercel.app/api?username=nimesh%2D1234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&hide_rank=true" height="185" />
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=nimesh-1234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&hide_rank=true"
+      height="185"
+      alt="GitHub Stats"
+    />
   </a>
+
   <a href="https://github.com/nimesh-1234">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=nimesh-1234&theme=tokyonight&hide_border=true" height="185" />
+    <img
+      src="https://streak-stats.demolab.com?user=nimesh-1234&theme=tokyonight&hide_border=true"
+      height="185"
+      alt="GitHub Streak Stats"
+    />
   </a>
 </p>
 
-<!-- Most Used Languages Card (Fixed URL Encoding for Hyphen) -->
+<!-- Most Used Languages -->
 <p align="left">
   <a href="https://github.com/nimesh-1234">
-    <img src="https://github-readme-stats-git-master-anuraghazras-projects.vercel.app/api/top-langs/?username=nimesh%2D1234&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" width="495" />
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimesh-1234&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"
+      width="495"
+      alt="Top Languages"
+    />
   </a>
 </p>
 
 <br clear="all">
 
-<!-- 100% Official Native GitHub Contribution Graph -->
+<!-- GitHub Contribution Activity Graph -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nimesh-1234&theme=tokyonight&bg_color=1a1b27&hide_border=true" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=nimesh-1234&theme=tokyo-night&bg_color=1a1b27&hide_border=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 <br clear="all">
 
 <h3 align="left">📊 Profile Summary (Native Metrics)</h3>
+
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nimesh-1234&theme=tokyonight" width="100%" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nimesh-1234&theme=tokyonight"
+    width="100%"
+    alt="GitHub Profile Summary"
+  />
 </p>
 
 <br clear="all">
